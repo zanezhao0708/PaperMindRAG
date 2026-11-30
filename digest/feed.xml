@@ -4,7 +4,35 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Sun, 29 Nov 2026 16:03:40 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:12:29 +0800</lastBuildDate>
+  <item>
+    <title>深度原型学习：医学影像中的统一分类体系与综述</title>
+    <link>https://arxiv.org/abs/2611.37458</link>
+    <description>本文系统综述了医学影像中的深度原型学习方法，提出R-L-U分类体系并定量分析101篇核心论文，揭示可解释性验证严重不足的问题。</description>
+    <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.37458</guid>
+  </item>
+  <item>
+    <title>Reg4AD：学习解读配准差异用于多类别3D异常检测</title>
+    <link>https://arxiv.org/abs/2611.37333</link>
+    <description>提出Reg4AD框架，通过融合局部残差上下文与多尺度结构差异来解读配准差异，实现多类别3D异常检测。</description>
+    <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.37333</guid>
+  </item>
+  <item>
+    <title>解锁密集视觉基础模型：通过位置去偏分段线性流形实现免训练少样本异常检测</title>
+    <link>https://arxiv.org/abs/2611.35541</link>
+    <description>提出免训练框架DPLM-AD，通过去除DINOv3特征中的位置偏差并拟合局部仿射子空间，实现高效少样本工业异常检测。</description>
+    <pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.35541</guid>
+  </item>
+  <item>
+    <title>HICA：面向一致视频异常检测的层次时间聚类与场景动态兼容性</title>
+    <link>https://arxiv.org/abs/2611.35716</link>
+    <description>提出层次内容自适应时间模块与静态-动态兼容模块，通过内容自适应时间分组和场景-动作兼容建模，实现更一致且类间方差更低的弱监督视频异常检测。</description>
+    <pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.35716</guid>
+  </item>
   <item>
     <title>HighwayVerse：面向公路基础设施异常理解的链式巡检基准</title>
     <link>https://arxiv.org/abs/2611.28800</link>
@@ -116,34 +144,6 @@
     <description>提出先融合多模态特征再重建的FBR范式，通过双向跨模态注意力与门控融合消除投影偏差和映射歧义，实现工业异常检测新SOTA。</description>
     <pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2611.24541</guid>
-  </item>
-  <item>
-    <title>ROBIN++：通过双域协同水印实现扩散模型的统一版权保护与篡改定位</title>
-    <link>https://arxiv.org/abs/2611.23793</link>
-    <description>提出双域协同水印框架ROBIN++，将鲁棒版权水印注入频域、脆弱定位水印注入空域，并通过双分支协同检测器实现版权验证与篡改定位的相互增强。</description>
-    <pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.23793</guid>
-  </item>
-  <item>
-    <title>病理随机化用于合成先验与零样本检测</title>
-    <link>https://arxiv.org/abs/2611.21975</link>
-    <description>提出PathoDraw生成含病理的脑MRI合成数据训练单一对比度无关模型，无需真实病理数据即实现零样本异常检测。</description>
-    <pubDate>Tue, 17 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.21975</guid>
-  </item>
-  <item>
-    <title>Region-VAD：基于区域选择的视频异常定位与检测</title>
-    <link>https://arxiv.org/abs/2611.21132</link>
-    <description>提出Region-VAD，先在冻结基础模型token网格上选出变化最大的矩形区域，再仅用区域内token做异常打分，实现弱监督视频异常定位与检测。</description>
-    <pubDate>Mon, 16 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.21132</guid>
-  </item>
-  <item>
-    <title>如何解释你无法解释的视频异常检测器</title>
-    <link>https://arxiv.org/abs/2611.21131</link>
-    <description>提出ETU框架，通过在特征空间做反事实干预来审计冻结的弱监督视频异常检测模型，揭示其依赖的语义结构。</description>
-    <pubDate>Mon, 16 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.21131</guid>
   </item>
 </channel>
 </rss>
