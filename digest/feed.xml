@@ -4,7 +4,35 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Mon, 30 Nov 2026 18:00:15 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:47:48 +0800</lastBuildDate>
+  <item>
+    <title>ReTTT-AD：面向零样本异常检测的测试时训练邻域预测</title>
+    <link>https://arxiv.org/abs/2611.41558</link>
+    <description>提出ReTTT-AD，将异常定义为违反局部上下文的空间不一致，通过测试时训练让预测器自适应每张测试图像的邻域规律，以预测残差检测零样本异常。</description>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.41558</guid>
+  </item>
+  <item>
+    <title>DecisionAD：具有一致答案与视觉证据的免训练异常检测</title>
+    <link>https://arxiv.org/abs/2611.41111</link>
+    <description>提出免训练异常检测器DecisionAD，通过读取问题极性保证答案一致，并生成证据图定位缺陷，在五个工业数据集上取得最高平均AUROC。</description>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.41111</guid>
+  </item>
+  <item>
+    <title>向内看：基于仿射自建模的免训练零样本点云异常检测</title>
+    <link>https://arxiv.org/abs/2611.40547</link>
+    <description>提出免训练零样本点云异常检测方法ASM，利用单个测试点云自身的局部相似区域构建低秩仿射模型，以仿射残差衡量异常程度。</description>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.40547</guid>
+  </item>
+  <item>
+    <title>时序关系指纹引导的时序异常检测正常性学习</title>
+    <link>https://arxiv.org/abs/2611.40311</link>
+    <description>提出ReFi-TS框架，将显式时序关系统计语义（五维关系指纹）融入深度表示学习，用于时间序列异常检测。</description>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.40311</guid>
+  </item>
   <item>
     <title>深度原型学习：医学影像中的统一分类体系与综述</title>
     <link>https://arxiv.org/abs/2611.37458</link>
@@ -116,34 +144,6 @@
     <description>提出SABL边缘计算流水线，在无人机上实时处理高光谱流，用ERX异常检测加DBSCAN空间滤波定位荒野搜救目标。</description>
     <pubDate>Fri, 20 Nov 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2611.27017</guid>
-  </item>
-  <item>
-    <title>分析大型视觉语言模型的多层视觉表示用于异常检测</title>
-    <link>https://arxiv.org/abs/2611.27128</link>
-    <description>系统分析大型视觉语言模型各层视觉特征及多层融合在异常检测中的效果，并给出面向视觉中心任务的表示选择经验。</description>
-    <pubDate>Fri, 20 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.27128</guid>
-  </item>
-  <item>
-    <title>合成缺陷在工业小型载具异常检测中的有效性</title>
-    <link>https://arxiv.org/abs/2611.26868</link>
-    <description>系统评估合成缺陷训练在真实工业小型载具数据集上对监督与无监督异常检测方法的有效性及不同噪声生成方式的影响。</description>
-    <pubDate>Fri, 20 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.26868</guid>
-  </item>
-  <item>
-    <title>AggCLIP：聚合CLIP实现零样本多模态异常检测</title>
-    <link>https://arxiv.org/abs/2611.24643</link>
-    <description>提出AggCLIP框架，通过几何感知与上下文感知的空间聚合模块及双流提示对比损失，适配冻结CLIP实现零样本多模态异常检测。</description>
-    <pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.24643</guid>
-  </item>
-  <item>
-    <title>先融合再重建：面向多模态工业异常检测的新型重建范式</title>
-    <link>https://arxiv.org/abs/2611.24541</link>
-    <description>提出先融合多模态特征再重建的FBR范式，通过双向跨模态注意力与门控融合消除投影偏差和映射歧义，实现工业异常检测新SOTA。</description>
-    <pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.24541</guid>
   </item>
 </channel>
 </rss>
