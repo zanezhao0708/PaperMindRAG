@@ -4,7 +4,42 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Wed, 02 Dec 2026 00:47:48 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:12:27 +0800</lastBuildDate>
+  <item>
+    <title>重新审视少样本多模态异常检测：无需启发式前后处理</title>
+    <link>https://arxiv.org/abs/2612.02050</link>
+    <description>提出DiFeMMAD方法，用流形投影和多模态块粘贴训练，去除启发式预处理与生成增强，在少样本多模态异常检测中实现更优定位。</description>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.02050</guid>
+  </item>
+  <item>
+    <title>更强的CLIP泛化能力能否迁移到零样本异常检测？</title>
+    <link>https://arxiv.org/abs/2612.01956</link>
+    <description>本文提出Generalization-AD Trend概念并设计TrendAD方法，通过保留全局表示、恢复末层patch特征与中间层正交对齐及轻量文本轴提示优化，使CLIP骨干泛化能力与零样本异常检测性能呈正相关。</description>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.01956</guid>
+  </item>
+  <item>
+    <title>SF-DST：通过非对称调制与A-LoRA适配视觉语言模型进行异常检测</title>
+    <link>https://arxiv.org/abs/2612.01552</link>
+    <description>提出SF-DST框架，用空间-频率双流Transformer和非对称跨模态调制捕捉高频缺陷，并用异常感知LoRA防止低秩子空间秩崩溃，实现工业异常检测。</description>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.01552</guid>
+  </item>
+  <item>
+    <title>对偶流匹配残差的多类异常检测</title>
+    <link>https://arxiv.org/abs/2612.01546</link>
+    <description>提出AFR方法，利用流匹配扩散Transformer在冻结DINOv2特征上的一步x预测，通过对偶噪声对消减预测误差，实现多类异常检测。</description>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.01546</guid>
+  </item>
+  <item>
+    <title>ShiftBench：分布偏移下工业视觉异常检测的鲁棒性基准</title>
+    <link>https://arxiv.org/abs/2612.00491</link>
+    <description>构建了包含25158张图像、16种分布偏移、5个严重等级和15个工业类别的大规模基准，系统评估工业视觉异常检测方法在部署相关分布偏移下的鲁棒性。</description>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.00491</guid>
+  </item>
   <item>
     <title>ReTTT-AD：面向零样本异常检测的测试时训练邻域预测</title>
     <link>https://arxiv.org/abs/2611.41558</link>
@@ -109,41 +144,6 @@
     <description>提出免训练框架VIDE，利用冻结CLIP嵌入为每个测试视频自适应估计正常场景分布并校正文本参考，从而降低异常偏置与提示敏感性。</description>
     <pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2611.32138</guid>
-  </item>
-  <item>
-    <title>医学影像中归因驱动数据策展的防泄漏审计</title>
-    <link>https://arxiv.org/abs/2611.31096</link>
-    <description>提出将归因驱动数据策展拆分为异常检测、危害估计与干预效用三项可检验主张，并通过患者隔离审计发现删除170个零值损坏样本并未提升3D CT血管造影分类器泛化性能。</description>
-    <pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.31096</guid>
-  </item>
-  <item>
-    <title>面向抽象视觉推理的以对象为中心的可微逻辑网络</title>
-    <link>https://arxiv.org/abs/2611.30736</link>
-    <description>提出Slot-Dwn神经符号架构，将无监督对象中心感知与基于查找表的布尔逻辑推理统一，实现抽象视觉推理。</description>
-    <pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.30736</guid>
-  </item>
-  <item>
-    <title>先检查再决策：证据引导的工业异常检测视觉搜索</title>
-    <link>https://arxiv.org/abs/2611.29551</link>
-    <description>提出EVAD框架，让多模态大模型通过MCTS引导的主动视觉搜索获取细粒度证据，实现可靠的工业异常检测与推理。</description>
-    <pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.29551</guid>
-  </item>
-  <item>
-    <title>SCRA-CLIP：面向零样本异常检测的球面上下文表征适配</title>
-    <link>https://arxiv.org/abs/2611.29545</link>
-    <description>提出SCRA-CLIP框架，通过球面原型条件提示和上下文偏差引导视觉适配，联合增强文本语义与视觉表征，实现零样本细粒度异常检测与定位。</description>
-    <pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.29545</guid>
-  </item>
-  <item>
-    <title>面向荒野搜救的无人机实时高光谱异常检测</title>
-    <link>https://arxiv.org/abs/2611.27017</link>
-    <description>提出SABL边缘计算流水线，在无人机上实时处理高光谱流，用ERX异常检测加DBSCAN空间滤波定位荒野搜救目标。</description>
-    <pubDate>Fri, 20 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.27017</guid>
   </item>
 </channel>
 </rss>
