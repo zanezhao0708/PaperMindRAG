@@ -4,7 +4,28 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Thu, 03 Dec 2026 06:12:27 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:34:22 +0800</lastBuildDate>
+  <item>
+    <title>工业异常检测中的数据使用协议：比较边界与部署要求的批判性综述</title>
+    <link>https://arxiv.org/abs/2612.03819</link>
+    <description>本文提出十二字段数据使用协议，系统审查工业异常检测中少样本/零样本/免训练方法的可比性与部署条件。</description>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.03819</guid>
+  </item>
+  <item>
+    <title>PRESS-AD：基于PCA残差的编码器监督与评分用于少样本工业异常检测</title>
+    <link>https://arxiv.org/abs/2612.03160</link>
+    <description>提出PRESS-AD，用拟合正常特征的PCA残差分数同时指导特征自适应和异常检测，无需独立检测头，在少样本工业异常检测中达到SOTA。</description>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.03160</guid>
+  </item>
+  <item>
+    <title>SelectIAD：面向工业异常检测任务自适应模型选择的专家启发式智能体</title>
+    <link>https://arxiv.org/abs/2612.03071</link>
+    <description>提出SelectIAD智能体框架，利用领域算法知识库和历史性能经验为工业异常检测任务自适应选择最优检测器，无需逐一测试所有模型。</description>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.03071</guid>
+  </item>
   <item>
     <title>重新审视少样本多模态异常检测：无需启发式前后处理</title>
     <link>https://arxiv.org/abs/2612.02050</link>
@@ -123,27 +144,6 @@
     <description>提出基于代理的ProX-MAD框架，通过聚合空间上下文为可学习的状态特定代理，实现统一的少样本医学异常检测。</description>
     <pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2611.32941</guid>
-  </item>
-  <item>
-    <title>UnifiedAD：通过证据校准实现跨模态单样本异常检测</title>
-    <link>https://arxiv.org/abs/2611.32551</link>
-    <description>提出UnifiedAD，仅需每个类别一个正常参考且无需梯度更新，通过异常证据校准统一单模态与多模态异常检测。</description>
-    <pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.32551</guid>
-  </item>
-  <item>
-    <title>单一子空间不够：面向免训练少样本异常检测的局部子空间方法</title>
-    <link>https://arxiv.org/abs/2611.32424</link>
-    <description>提出LocalSubspaceAD，用k-means将patch特征聚类并为每簇拟合独立子空间，以最小重投影残差评分，实现免训练少样本工业异常检测。</description>
-    <pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.32424</guid>
-  </item>
-  <item>
-    <title>VIDE：基于视觉内在分布估计的免训练视频异常检测</title>
-    <link>https://arxiv.org/abs/2611.32138</link>
-    <description>提出免训练框架VIDE，利用冻结CLIP嵌入为每个测试视频自适应估计正常场景分布并校正文本参考，从而降低异常偏置与提示敏感性。</description>
-    <pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.32138</guid>
   </item>
 </channel>
 </rss>
