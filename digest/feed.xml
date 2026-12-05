@@ -4,7 +4,21 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Fri, 04 Dec 2026 09:34:22 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:36:01 +0800</lastBuildDate>
+  <item>
+    <title>当视觉适应侵蚀文本锚点：面向零样本异常检测的跨模型锚点共享</title>
+    <link>https://arxiv.org/abs/2612.05319</link>
+    <description>发现视觉适应会导致文本锚点分离度停滞的“锚点侵蚀”现象，提出双解码器共享同一对文本锚点的CoMAS框架，提升零样本异常检测性能。</description>
+    <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.05319</guid>
+  </item>
+  <item>
+    <title>好的、坏的和虚假的：解释和编辑视觉语言模型中的稀疏特征用于视频异常检测</title>
+    <link>https://arxiv.org/abs/2612.05272</link>
+    <description>追踪视觉语言模型稀疏特征激活到视频帧和空间区域，揭示异常检测中的物体、状态、运动等模式，并跨模型比较共享与特有视觉概念。</description>
+    <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.05272</guid>
+  </item>
   <item>
     <title>工业异常检测中的数据使用协议：比较边界与部署要求的批判性综述</title>
     <link>https://arxiv.org/abs/2612.03819</link>
@@ -130,20 +144,6 @@
     <description>提出FetalBUAD框架，通过体素级脑龄估计建立内部生物学参考，实现胎儿脑MRI无监督异常检测与病灶定位。</description>
     <pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2611.28505</guid>
-  </item>
-  <item>
-    <title>ADClaw：面向工业异常检测与理解的可编程视觉智能体</title>
-    <link>https://arxiv.org/abs/2611.34591</link>
-    <description>提出无需任务微调的可编程视觉智能体ADClaw，通过编写并执行代码反复检验异常假设，实现工业异常检测、定位与理解。</description>
-    <pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.34591</guid>
-  </item>
-  <item>
-    <title>ProX-MAD：聚合空间上下文为代表性代理用于少样本医学异常检测</title>
-    <link>https://arxiv.org/abs/2611.32941</link>
-    <description>提出基于代理的ProX-MAD框架，通过聚合空间上下文为可学习的状态特定代理，实现统一的少样本医学异常检测。</description>
-    <pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.32941</guid>
   </item>
 </channel>
 </rss>
