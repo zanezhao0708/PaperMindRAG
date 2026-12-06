@@ -4,7 +4,49 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Sat, 05 Dec 2026 16:36:01 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:20:40 +0800</lastBuildDate>
+  <item>
+    <title>OWA-LAD：面向免训练逻辑异常检测的开放世界智能体组件建模</title>
+    <link>https://arxiv.org/abs/2612.04956</link>
+    <description>提出免训练开放世界智能体框架OWA-LAD，自动发现新产品细粒度组件并构建像素掩码，实现逻辑与结构异常检测。</description>
+    <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.04956</guid>
+  </item>
+  <item>
+    <title>3D异常检测中固定、塑形与自适应伪异常采样的无标签选择规则</title>
+    <link>https://arxiv.org/abs/2612.02950</link>
+    <description>提出PHT无标签诊断指标，判断3D异常检测中各伪异常合成因子应采用固定、预训练塑形还是训练中自适应采样，并据此构建开环异常工厂OLAF。</description>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.02950</guid>
+  </item>
+  <item>
+    <title>容量均衡重建用于图像检测中的多类异常检测</title>
+    <link>https://arxiv.org/abs/2611.39483</link>
+    <description>提出容量均衡原理并设计CER方法，通过提升正常图像重建保真度与异常图像敏感性来优化多类无监督异常检测性能。</description>
+    <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.39483</guid>
+  </item>
+  <item>
+    <title>弱标签足以从冻结MLLM神经元中读出事件响应模式</title>
+    <link>https://arxiv.org/abs/2611.39456</link>
+    <description>提出NERVE，利用冻结多模态大模型神经元的低维事件响应模式，仅凭视频级弱标签单次前向即可实时定位视频事件。</description>
+    <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.39456</guid>
+  </item>
+  <item>
+    <title>说出你所知：面向多模态大模型的探针门控引导</title>
+    <link>https://arxiv.org/abs/2611.39455</link>
+    <description>提出探针门控引导方法，仅在探针与零样本输出不一致时对多模态大模型进行轻量干预，以纠正错误判断同时保留原本正确的输出。</description>
+    <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.39455</guid>
+  </item>
+  <item>
+    <title>超越孤立块匹配：双尺度共模抑制的无训练少样本异常检测</title>
+    <link>https://arxiv.org/abs/2611.38044</link>
+    <description>提出双尺度共模抑制方法，在冻结DINOv2单次前向中同时去除空间与分布共模干扰，实现无训练少样本异常检测。</description>
+    <pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2611.38044</guid>
+  </item>
   <item>
     <title>当视觉适应侵蚀文本锚点：面向零样本异常检测的跨模型锚点共享</title>
     <link>https://arxiv.org/abs/2612.05319</link>
@@ -102,48 +144,6 @@
     <description>提出ReFi-TS框架，将显式时序关系统计语义（五维关系指纹）融入深度表示学习，用于时间序列异常检测。</description>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2611.40311</guid>
-  </item>
-  <item>
-    <title>深度原型学习：医学影像中的统一分类体系与综述</title>
-    <link>https://arxiv.org/abs/2611.37458</link>
-    <description>本文系统综述了医学影像中的深度原型学习方法，提出R-L-U分类体系并定量分析101篇核心论文，揭示可解释性验证严重不足的问题。</description>
-    <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.37458</guid>
-  </item>
-  <item>
-    <title>Reg4AD：学习解读配准差异用于多类别3D异常检测</title>
-    <link>https://arxiv.org/abs/2611.37333</link>
-    <description>提出Reg4AD框架，通过融合局部残差上下文与多尺度结构差异来解读配准差异，实现多类别3D异常检测。</description>
-    <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.37333</guid>
-  </item>
-  <item>
-    <title>解锁密集视觉基础模型：通过位置去偏分段线性流形实现免训练少样本异常检测</title>
-    <link>https://arxiv.org/abs/2611.35541</link>
-    <description>提出免训练框架DPLM-AD，通过去除DINOv3特征中的位置偏差并拟合局部仿射子空间，实现高效少样本工业异常检测。</description>
-    <pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.35541</guid>
-  </item>
-  <item>
-    <title>HICA：面向一致视频异常检测的层次时间聚类与场景动态兼容性</title>
-    <link>https://arxiv.org/abs/2611.35716</link>
-    <description>提出层次内容自适应时间模块与静态-动态兼容模块，通过内容自适应时间分组和场景-动作兼容建模，实现更一致且类间方差更低的弱监督视频异常检测。</description>
-    <pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.35716</guid>
-  </item>
-  <item>
-    <title>HighwayVerse：面向公路基础设施异常理解的链式巡检基准</title>
-    <link>https://arxiv.org/abs/2611.28800</link>
-    <description>提出公路基础设施巡检递进链HIIP-Chain及包含14143条真实巡检记录、84858个专家问答的HighwayVerse基准，并设计免训练检索增强框架LaneRAG。</description>
-    <pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.28800</guid>
-  </item>
-  <item>
-    <title>胎儿大脑无监督异常检测的简单基线</title>
-    <link>https://arxiv.org/abs/2611.28505</link>
-    <description>提出FetalBUAD框架，通过体素级脑龄估计建立内部生物学参考，实现胎儿脑MRI无监督异常检测与病灶定位。</description>
-    <pubDate>Sat, 21 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.28505</guid>
   </item>
 </channel>
 </rss>
