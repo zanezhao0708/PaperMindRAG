@@ -4,7 +4,28 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Sun, 06 Dec 2026 16:20:40 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:10:07 +0800</lastBuildDate>
+  <item>
+    <title>Harness-AD：面向持续外观漂移下冻结异常检测器的即插即用证据验证框架</title>
+    <link>https://arxiv.org/abs/2612.07216</link>
+    <description>提出即插即用框架Harness-AD，通过校准、局部证据审查与修复-对照干预验证，选择性纠正冻结工业异常检测器在持续外观漂移下的预测。</description>
+    <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.07216</guid>
+  </item>
+  <item>
+    <title>CarlAnomaly：面向自动驾驶的大规模多模态异常检测基准</title>
+    <link>https://arxiv.org/abs/2612.06583</link>
+    <description>构建了基于CARLA的大规模多模态自动驾驶异常检测基准，提供同步多传感器数据并支持多层级异常评估。</description>
+    <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.06583</guid>
+  </item>
+  <item>
+    <title>O-JAT：面向视频理解的以对象为中心的推理-行动-观察联合智能体训练</title>
+    <link>https://arxiv.org/abs/2612.06478</link>
+    <description>提出O-JAT智能体系统，用轻量编排模型和以对象为中心的视觉工具操作空间，配合三阶段联合训练，在复杂视频理解任务上超越GPT-4o等前沿模型。</description>
+    <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.06478</guid>
+  </item>
   <item>
     <title>OWA-LAD：面向免训练逻辑异常检测的开放世界智能体组件建模</title>
     <link>https://arxiv.org/abs/2612.04956</link>
@@ -123,27 +144,6 @@
     <description>提出ReTTT-AD，将异常定义为违反局部上下文的空间不一致，通过测试时训练让预测器自适应每张测试图像的邻域规律，以预测残差检测零样本异常。</description>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2611.41558</guid>
-  </item>
-  <item>
-    <title>DecisionAD：具有一致答案与视觉证据的免训练异常检测</title>
-    <link>https://arxiv.org/abs/2611.41111</link>
-    <description>提出免训练异常检测器DecisionAD，通过读取问题极性保证答案一致，并生成证据图定位缺陷，在五个工业数据集上取得最高平均AUROC。</description>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.41111</guid>
-  </item>
-  <item>
-    <title>向内看：基于仿射自建模的免训练零样本点云异常检测</title>
-    <link>https://arxiv.org/abs/2611.40547</link>
-    <description>提出免训练零样本点云异常检测方法ASM，利用单个测试点云自身的局部相似区域构建低秩仿射模型，以仿射残差衡量异常程度。</description>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.40547</guid>
-  </item>
-  <item>
-    <title>时序关系指纹引导的时序异常检测正常性学习</title>
-    <link>https://arxiv.org/abs/2611.40311</link>
-    <description>提出ReFi-TS框架，将显式时序关系统计语义（五维关系指纹）融入深度表示学习，用于时间序列异常检测。</description>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.40311</guid>
   </item>
 </channel>
 </rss>
