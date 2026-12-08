@@ -4,7 +4,42 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Mon, 07 Dec 2026 17:59:26 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:26:46 +0800</lastBuildDate>
+  <item>
+    <title>TRACE：面向多变量时间序列的免训练视觉异常检测与根因解释</title>
+    <link>https://arxiv.org/abs/2612.10987</link>
+    <description>提出免训练框架TRACE，用依赖感知的平行坐标轨迹渲染将多变量时间序列转为图像，借助冻结视觉模型检测异常并由视觉语言模型排序根因变量。</description>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.10987</guid>
+  </item>
+  <item>
+    <title>TanField：用于免训练3D异常检测的局部几何参考场</title>
+    <link>https://arxiv.org/abs/2612.10699</link>
+    <description>提出一种无需训练、无需神经网络的3D异常检测器，直接基于正常参考扫描，通过局部几何偏差度量实现点级与对象级异常检测。</description>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.10699</guid>
+  </item>
+  <item>
+    <title>PointSimAD：基于内在自相似性的免训练零样本3D异常检测</title>
+    <link>https://arxiv.org/abs/2612.10611</link>
+    <description>提出免训练零样本3D异常检测框架PointSimAD，无需外部工业数据微调，直接利用目标点云内在结构实现异常检测与定位。</description>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.10611</guid>
+  </item>
+  <item>
+    <title>IntraRec：基于实例内结构重复的无训练3D异常检测</title>
+    <link>https://arxiv.org/abs/2612.10232</link>
+    <description>提出无需训练和参考样本的3D异常检测方法，利用单个测试物体内部局部结构的几何重复性来识别异常。</description>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.10232</guid>
+  </item>
+  <item>
+    <title>适应光照而非缺陷：面向视觉异常检测的锚定阈值重校准</title>
+    <link>https://arxiv.org/abs/2612.09701</link>
+    <description>提出Compensated Tail Anchoring方法，利用低分位数并结合缺陷流行率估计，在无需标签和重训练的情况下自适应调整异常检测决策阈值，抑制光照变化引起的误报。</description>
+    <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.09701</guid>
+  </item>
   <item>
     <title>Harness-AD：面向持续外观漂移下冻结异常检测器的即插即用证据验证框架</title>
     <link>https://arxiv.org/abs/2612.07216</link>
@@ -109,41 +144,6 @@
     <description>提出DiFeMMAD方法，用流形投影和多模态块粘贴训练，去除启发式预处理与生成增强，在少样本多模态异常检测中实现更优定位。</description>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.02050</guid>
-  </item>
-  <item>
-    <title>更强的CLIP泛化能力能否迁移到零样本异常检测？</title>
-    <link>https://arxiv.org/abs/2612.01956</link>
-    <description>本文提出Generalization-AD Trend概念并设计TrendAD方法，通过保留全局表示、恢复末层patch特征与中间层正交对齐及轻量文本轴提示优化，使CLIP骨干泛化能力与零样本异常检测性能呈正相关。</description>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.01956</guid>
-  </item>
-  <item>
-    <title>SF-DST：通过非对称调制与A-LoRA适配视觉语言模型进行异常检测</title>
-    <link>https://arxiv.org/abs/2612.01552</link>
-    <description>提出SF-DST框架，用空间-频率双流Transformer和非对称跨模态调制捕捉高频缺陷，并用异常感知LoRA防止低秩子空间秩崩溃，实现工业异常检测。</description>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.01552</guid>
-  </item>
-  <item>
-    <title>对偶流匹配残差的多类异常检测</title>
-    <link>https://arxiv.org/abs/2612.01546</link>
-    <description>提出AFR方法，利用流匹配扩散Transformer在冻结DINOv2特征上的一步x预测，通过对偶噪声对消减预测误差，实现多类异常检测。</description>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.01546</guid>
-  </item>
-  <item>
-    <title>ShiftBench：分布偏移下工业视觉异常检测的鲁棒性基准</title>
-    <link>https://arxiv.org/abs/2612.00491</link>
-    <description>构建了包含25158张图像、16种分布偏移、5个严重等级和15个工业类别的大规模基准，系统评估工业视觉异常检测方法在部署相关分布偏移下的鲁棒性。</description>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.00491</guid>
-  </item>
-  <item>
-    <title>ReTTT-AD：面向零样本异常检测的测试时训练邻域预测</title>
-    <link>https://arxiv.org/abs/2611.41558</link>
-    <description>提出ReTTT-AD，将异常定义为违反局部上下文的空间不一致，通过测试时训练让预测器自适应每张测试图像的邻域规律，以预测残差检测零样本异常。</description>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.41558</guid>
   </item>
 </channel>
 </rss>
