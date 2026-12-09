@@ -4,7 +4,21 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Tue, 08 Dec 2026 19:26:46 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:07:41 +0800</lastBuildDate>
+  <item>
+    <title>别丢弃，复用：你的ViT暗藏零样本视觉异常检测能力</title>
+    <link>https://arxiv.org/abs/2612.12513</link>
+    <description>提出GLP-AD框架，仅用冻结的预训练ViT视觉编码器、不依赖文本先验，在视觉特征空间实现高效鲁棒的零样本异常检测。</description>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.12513</guid>
+  </item>
+  <item>
+    <title>用于视觉异常检测的异常蒸馏轻量Transformer</title>
+    <link>https://arxiv.org/abs/2612.12232</link>
+    <description>提出异常蒸馏流程将大模型多尺度异常表征迁移到不足10M参数的轻量Transformer，在工业与医学基准上匹配大模型性能并实现超100FPS推理。</description>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.12232</guid>
+  </item>
   <item>
     <title>TRACE：面向多变量时间序列的免训练视觉异常检测与根因解释</title>
     <link>https://arxiv.org/abs/2612.10987</link>
@@ -130,20 +144,6 @@
     <description>提出PRESS-AD，用拟合正常特征的PCA残差分数同时指导特征自适应和异常检测，无需独立检测头，在少样本工业异常检测中达到SOTA。</description>
     <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.03160</guid>
-  </item>
-  <item>
-    <title>SelectIAD：面向工业异常检测任务自适应模型选择的专家启发式智能体</title>
-    <link>https://arxiv.org/abs/2612.03071</link>
-    <description>提出SelectIAD智能体框架，利用领域算法知识库和历史性能经验为工业异常检测任务自适应选择最优检测器，无需逐一测试所有模型。</description>
-    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.03071</guid>
-  </item>
-  <item>
-    <title>重新审视少样本多模态异常检测：无需启发式前后处理</title>
-    <link>https://arxiv.org/abs/2612.02050</link>
-    <description>提出DiFeMMAD方法，用流形投影和多模态块粘贴训练，去除启发式预处理与生成增强，在少样本多模态异常检测中实现更优定位。</description>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.02050</guid>
   </item>
 </channel>
 </rss>
