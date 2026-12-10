@@ -4,7 +4,28 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Wed, 09 Dec 2026 20:07:41 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:54:39 +0800</lastBuildDate>
+  <item>
+    <title>PIGS：结合预训练几何与可提示分割的稀疏视角城市资产挖掘</title>
+    <link>https://arxiv.org/abs/2612.14645</link>
+    <description>提出零样本语义挖掘流程PIGS，融合预训练视觉几何Transformer、可提示实例分割器和2D高斯泼溅基底，从少量航拍图挖掘结构化城市资产。</description>
+    <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.14645</guid>
+  </item>
+  <item>
+    <title>CompActAD：组合激活最近邻匹配的无语言少样本视觉异常检测</title>
+    <link>https://arxiv.org/abs/2612.14091</link>
+    <description>提出CompActAD，将patch最近邻扩展为视觉词袋并加组合激活门控，无需语言或训练即在少样本异常检测上超越基于MLLM的AnomalyAgent。</description>
+    <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.14091</guid>
+  </item>
+  <item>
+    <title>DiffNeuron：解码视觉基础模型中的潜在差异知识</title>
+    <link>https://arxiv.org/abs/2612.14741</link>
+    <description>提出DiffNeuron，通过比较神经元在目标与背景上的激活差异来筛选差异选择性神经元，无需训练即可同时用于异常检测和变化检测。</description>
+    <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.14741</guid>
+  </item>
   <item>
     <title>别丢弃，复用：你的ViT暗藏零样本视觉异常检测能力</title>
     <link>https://arxiv.org/abs/2612.12513</link>
@@ -123,27 +144,6 @@
     <description>发现视觉适应会导致文本锚点分离度停滞的“锚点侵蚀”现象，提出双解码器共享同一对文本锚点的CoMAS框架，提升零样本异常检测性能。</description>
     <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.05319</guid>
-  </item>
-  <item>
-    <title>好的、坏的和虚假的：解释和编辑视觉语言模型中的稀疏特征用于视频异常检测</title>
-    <link>https://arxiv.org/abs/2612.05272</link>
-    <description>追踪视觉语言模型稀疏特征激活到视频帧和空间区域，揭示异常检测中的物体、状态、运动等模式，并跨模型比较共享与特有视觉概念。</description>
-    <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.05272</guid>
-  </item>
-  <item>
-    <title>工业异常检测中的数据使用协议：比较边界与部署要求的批判性综述</title>
-    <link>https://arxiv.org/abs/2612.03819</link>
-    <description>本文提出十二字段数据使用协议，系统审查工业异常检测中少样本/零样本/免训练方法的可比性与部署条件。</description>
-    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.03819</guid>
-  </item>
-  <item>
-    <title>PRESS-AD：基于PCA残差的编码器监督与评分用于少样本工业异常检测</title>
-    <link>https://arxiv.org/abs/2612.03160</link>
-    <description>提出PRESS-AD，用拟合正常特征的PCA残差分数同时指导特征自适应和异常检测，无需独立检测头，在少样本工业异常检测中达到SOTA。</description>
-    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.03160</guid>
   </item>
 </channel>
 </rss>
