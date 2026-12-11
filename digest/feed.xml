@@ -4,7 +4,21 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Thu, 10 Dec 2026 22:54:39 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:54:54 +0800</lastBuildDate>
+  <item>
+    <title>CMRC：面向跨域零样本异常检测的一致多级表示校准</title>
+    <link>https://arxiv.org/abs/2612.16016</link>
+    <description>提出一致多级表示校准方法，从像素、图像和语义三个层面提升跨域零样本异常检测中多级表示的稳定性，使源域阈值可直接迁移到未见目标域。</description>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.16016</guid>
+  </item>
+  <item>
+    <title>预算化内存更新与选择性高分辨率细化的小样本工业异常检测</title>
+    <link>https://arxiv.org/abs/2612.16943</link>
+    <description>提出一种分辨率路由的小样本工业异常检测变体，通过448像素打分、224像素筛选更新内存库、仅对报警图像用896像素细化，在VisA六类上提升图像与像素AUROC。</description>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.16943</guid>
+  </item>
   <item>
     <title>PIGS：结合预训练几何与可提示分割的稀疏视角城市资产挖掘</title>
     <link>https://arxiv.org/abs/2612.14645</link>
@@ -130,20 +144,6 @@
     <description>提出探针门控引导方法，仅在探针与零样本输出不一致时对多模态大模型进行轻量干预，以纠正错误判断同时保留原本正确的输出。</description>
     <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2611.39455</guid>
-  </item>
-  <item>
-    <title>超越孤立块匹配：双尺度共模抑制的无训练少样本异常检测</title>
-    <link>https://arxiv.org/abs/2611.38044</link>
-    <description>提出双尺度共模抑制方法，在冻结DINOv2单次前向中同时去除空间与分布共模干扰，实现无训练少样本异常检测。</description>
-    <pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.38044</guid>
-  </item>
-  <item>
-    <title>当视觉适应侵蚀文本锚点：面向零样本异常检测的跨模型锚点共享</title>
-    <link>https://arxiv.org/abs/2612.05319</link>
-    <description>发现视觉适应会导致文本锚点分离度停滞的“锚点侵蚀”现象，提出双解码器共享同一对文本锚点的CoMAS框架，提升零样本异常检测性能。</description>
-    <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.05319</guid>
   </item>
 </channel>
 </rss>
