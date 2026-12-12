@@ -4,7 +4,21 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Fri, 11 Dec 2026 23:54:54 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:10:24 +0800</lastBuildDate>
+  <item>
+    <title>边缘化时序答案的无训练视频异常检测</title>
+    <link>https://arxiv.org/abs/2612.09485</link>
+    <description>提出FAM-VAD，将长片段整体输入视觉语言模型询问异常发生时段，通过对候选区间答案做逐帧边缘化得到异常分数，无需训练即可检测视频异常。</description>
+    <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.09485</guid>
+  </item>
+  <item>
+    <title>共同观察，独立推理：解耦键值构建的无训练视频异常检测</title>
+    <link>https://arxiv.org/abs/2612.09472</link>
+    <description>提出DeCoVAD，在冻结的视觉语言模型中用不同时间依赖分别构建注意力键和值，实现无需训练的视频异常检测。</description>
+    <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.09472</guid>
+  </item>
   <item>
     <title>CMRC：面向跨域零样本异常检测的一致多级表示校准</title>
     <link>https://arxiv.org/abs/2612.16016</link>
@@ -130,20 +144,6 @@
     <description>提出容量均衡原理并设计CER方法，通过提升正常图像重建保真度与异常图像敏感性来优化多类无监督异常检测性能。</description>
     <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2611.39483</guid>
-  </item>
-  <item>
-    <title>弱标签足以从冻结MLLM神经元中读出事件响应模式</title>
-    <link>https://arxiv.org/abs/2611.39456</link>
-    <description>提出NERVE，利用冻结多模态大模型神经元的低维事件响应模式，仅凭视频级弱标签单次前向即可实时定位视频事件。</description>
-    <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.39456</guid>
-  </item>
-  <item>
-    <title>说出你所知：面向多模态大模型的探针门控引导</title>
-    <link>https://arxiv.org/abs/2611.39455</link>
-    <description>提出探针门控引导方法，仅在探针与零样本输出不一致时对多模态大模型进行轻量干预，以纠正错误判断同时保留原本正确的输出。</description>
-    <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.39455</guid>
   </item>
 </channel>
 </rss>
