@@ -4,7 +4,21 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Sun, 13 Dec 2026 21:58:15 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:00:13 +0800</lastBuildDate>
+  <item>
+    <title>UniVAD：基于视觉测试时提示的未见异常检测统一框架</title>
+    <link>https://arxiv.org/abs/2612.18327</link>
+    <description>提出UniVAD统一框架，利用测试时视觉提示（正常/异常/对比）实现无需再训练的未见异常检测与定位。</description>
+    <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.18327</guid>
+  </item>
+  <item>
+    <title>ViPDA：利用预训练视觉先验与双路径适配提升VLM工业异常检测</title>
+    <link>https://arxiv.org/abs/2612.18297</link>
+    <description>提出ViPDA参数高效框架，显式提取并双路径路由异常视觉先验以缓解VLM工业异常检测中的视觉异常先验稀释问题。</description>
+    <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.18297</guid>
+  </item>
   <item>
     <title>边缘化时序答案的无训练视频异常检测</title>
     <link>https://arxiv.org/abs/2612.09485</link>
@@ -130,20 +144,6 @@
     <description>提出免训练开放世界智能体框架OWA-LAD，自动发现新产品细粒度组件并构建像素掩码，实现逻辑与结构异常检测。</description>
     <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.04956</guid>
-  </item>
-  <item>
-    <title>3D异常检测中固定、塑形与自适应伪异常采样的无标签选择规则</title>
-    <link>https://arxiv.org/abs/2612.02950</link>
-    <description>提出PHT无标签诊断指标，判断3D异常检测中各伪异常合成因子应采用固定、预训练塑形还是训练中自适应采样，并据此构建开环异常工厂OLAF。</description>
-    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.02950</guid>
-  </item>
-  <item>
-    <title>容量均衡重建用于图像检测中的多类异常检测</title>
-    <link>https://arxiv.org/abs/2611.39483</link>
-    <description>提出容量均衡原理并设计CER方法，通过提升正常图像重建保真度与异常图像敏感性来优化多类无监督异常检测性能。</description>
-    <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2611.39483</guid>
   </item>
 </channel>
 </rss>
