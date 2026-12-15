@@ -4,7 +4,42 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Mon, 14 Dec 2026 23:53:48 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:54:07 +0800</lastBuildDate>
+  <item>
+    <title>SceneVAU-Bench：场景特定视频异常理解基准</title>
+    <link>https://arxiv.org/abs/2612.20127</link>
+    <description>提出SceneVAU-Bench基准，为单场景VAD数据集补充自然语言异常描述，从识别、时序检测、空间定位、目标跟踪和上下文理解等多维度评测12种现有方法，揭示当前方法在场景特定异常理解上的显著不足。</description>
+    <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.20127</guid>
+  </item>
+  <item>
+    <title>FlexVAD：基于异常专家混合的灵活视频异常检测</title>
+    <link>https://arxiv.org/abs/2612.19716</link>
+    <description>提出弱监督框架FlexVAD，通过异常专家混合、语义引导路由和双注意力多模态融合，同时兼顾闭集与开集场景的视频异常检测。</description>
+    <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.19716</guid>
+  </item>
+  <item>
+    <title>CELAD：面向逻辑异常检测的组合式评估</title>
+    <link>https://arxiv.org/abs/2612.19309</link>
+    <description>提出组合式逻辑异常检测基准CELAD及基于DETR的免训练匹配框架ROMAD，在全样本与少样本设置下均达SOTA。</description>
+    <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.19309</guid>
+  </item>
+  <item>
+    <title>广义多模态工业异常检测</title>
+    <link>https://arxiv.org/abs/2612.19150</link>
+    <description>提出广义多模态工业异常检测任务与GemiAD框架，用单一架构支持RGB、点云、文本等多种输入组合，并在多基准上全面超越现有方法。</description>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.19150</guid>
+  </item>
+  <item>
+    <title>释放正常样本：面向弱监督细粒度视频异常检测的语义解耦多实例学习</title>
+    <link>https://arxiv.org/abs/2612.19737</link>
+    <description>提出语义解耦多实例学习训练策略SD-MIL，将传统MIL优化分解为异常语义保持与正常语义增强两个目标，缓解视频级标签对正常片段的错误抑制。</description>
+    <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.19737</guid>
+  </item>
   <item>
     <title>UniVAD：基于视觉测试时提示的未见异常检测统一框架</title>
     <link>https://arxiv.org/abs/2612.18327</link>
@@ -109,41 +144,6 @@
     <description>提出无需训练和参考样本的3D异常检测方法，利用单个测试物体内部局部结构的几何重复性来识别异常。</description>
     <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.10232</guid>
-  </item>
-  <item>
-    <title>适应光照而非缺陷：面向视觉异常检测的锚定阈值重校准</title>
-    <link>https://arxiv.org/abs/2612.09701</link>
-    <description>提出Compensated Tail Anchoring方法，利用低分位数并结合缺陷流行率估计，在无需标签和重训练的情况下自适应调整异常检测决策阈值，抑制光照变化引起的误报。</description>
-    <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.09701</guid>
-  </item>
-  <item>
-    <title>Harness-AD：面向持续外观漂移下冻结异常检测器的即插即用证据验证框架</title>
-    <link>https://arxiv.org/abs/2612.07216</link>
-    <description>提出即插即用框架Harness-AD，通过校准、局部证据审查与修复-对照干预验证，选择性纠正冻结工业异常检测器在持续外观漂移下的预测。</description>
-    <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.07216</guid>
-  </item>
-  <item>
-    <title>CarlAnomaly：面向自动驾驶的大规模多模态异常检测基准</title>
-    <link>https://arxiv.org/abs/2612.06583</link>
-    <description>构建了基于CARLA的大规模多模态自动驾驶异常检测基准，提供同步多传感器数据并支持多层级异常评估。</description>
-    <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.06583</guid>
-  </item>
-  <item>
-    <title>O-JAT：面向视频理解的以对象为中心的推理-行动-观察联合智能体训练</title>
-    <link>https://arxiv.org/abs/2612.06478</link>
-    <description>提出O-JAT智能体系统，用轻量编排模型和以对象为中心的视觉工具操作空间，配合三阶段联合训练，在复杂视频理解任务上超越GPT-4o等前沿模型。</description>
-    <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.06478</guid>
-  </item>
-  <item>
-    <title>OWA-LAD：面向免训练逻辑异常检测的开放世界智能体组件建模</title>
-    <link>https://arxiv.org/abs/2612.04956</link>
-    <description>提出免训练开放世界智能体框架OWA-LAD，自动发现新产品细粒度组件并构建像素掩码，实现逻辑与结构异常检测。</description>
-    <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.04956</guid>
   </item>
 </channel>
 </rss>
