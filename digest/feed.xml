@@ -4,7 +4,7 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Wed, 16 Dec 2026 03:54:07 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:59:52 +0800</lastBuildDate>
   <item>
     <title>SceneVAU-Bench：场景特定视频异常理解基准</title>
     <link>https://arxiv.org/abs/2612.20127</link>
@@ -32,6 +32,20 @@
     <description>提出广义多模态工业异常检测任务与GemiAD框架，用单一架构支持RGB、点云、文本等多种输入组合，并在多基准上全面超越现有方法。</description>
     <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.19150</guid>
+  </item>
+  <item>
+    <title>Embodied-AD：通过机器人视角采集的工业异常检测</title>
+    <link>https://arxiv.org/abs/2612.24290</link>
+    <description>提出RoboIAD-40仿真基准与Embodied-AD统一框架，用3D高斯模板渲染位姿对齐的正常参考来条件化2D特征重建检测器，实现被动与主动机器人巡检。</description>
+    <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.24290</guid>
+  </item>
+  <item>
+    <title>AnoCalib：面向零样本工业异常检测的统一异常感知特征校准</title>
+    <link>https://arxiv.org/abs/2612.23687</link>
+    <description>提出一种即插即用、可在测试时学习的异常感知特征校准方法，通过可训练适配器、校准损失和无标签冷启动策略增强视觉基础模型的正常-异常判别能力，显著提升多种零样本工业异常检测框架性能。</description>
+    <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.23687</guid>
   </item>
   <item>
     <title>释放正常样本：面向弱监督细粒度视频异常检测的语义解耦多实例学习</title>
@@ -130,20 +144,6 @@
     <description>提出一种无需训练、无需神经网络的3D异常检测器，直接基于正常参考扫描，通过局部几何偏差度量实现点级与对象级异常检测。</description>
     <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.10699</guid>
-  </item>
-  <item>
-    <title>PointSimAD：基于内在自相似性的免训练零样本3D异常检测</title>
-    <link>https://arxiv.org/abs/2612.10611</link>
-    <description>提出免训练零样本3D异常检测框架PointSimAD，无需外部工业数据微调，直接利用目标点云内在结构实现异常检测与定位。</description>
-    <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.10611</guid>
-  </item>
-  <item>
-    <title>IntraRec：基于实例内结构重复的无训练3D异常检测</title>
-    <link>https://arxiv.org/abs/2612.10232</link>
-    <description>提出无需训练和参考样本的3D异常检测方法，利用单个测试物体内部局部结构的几何重复性来识别异常。</description>
-    <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.10232</guid>
   </item>
 </channel>
 </rss>
