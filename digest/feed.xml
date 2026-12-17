@@ -4,7 +4,21 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Wed, 16 Dec 2026 19:59:52 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:44:56 +0800</lastBuildDate>
+  <item>
+    <title>VideoFoundry：面向可扩展视频采集与标注的自进化智能体数据引擎</title>
+    <link>https://arxiv.org/abs/2612.26190</link>
+    <description>提出自进化智能体数据引擎VideoFoundry，联合自动化视频采集与标注，依据目标VideoLLM的验证反馈迭代优化搜索查询和标注策略，以极少人工干预构建领域相关训练数据。</description>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.26190</guid>
+  </item>
+  <item>
+    <title>CORE-VAD：标签偏移下的上下文感知视频异常检测</title>
+    <link>https://arxiv.org/abs/2612.26062</link>
+    <description>提出CORE-VAD框架，利用预训练多模态大模型作为判别编码器捕捉同一事件的上下文差异，解决弱监督视频异常检测中的训练时与测试时标签偏移问题。</description>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.26062</guid>
+  </item>
   <item>
     <title>SceneVAU-Bench：场景特定视频异常理解基准</title>
     <link>https://arxiv.org/abs/2612.20127</link>
@@ -130,20 +144,6 @@
     <description>提出异常蒸馏流程将大模型多尺度异常表征迁移到不足10M参数的轻量Transformer，在工业与医学基准上匹配大模型性能并实现超100FPS推理。</description>
     <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.12232</guid>
-  </item>
-  <item>
-    <title>TRACE：面向多变量时间序列的免训练视觉异常检测与根因解释</title>
-    <link>https://arxiv.org/abs/2612.10987</link>
-    <description>提出免训练框架TRACE，用依赖感知的平行坐标轨迹渲染将多变量时间序列转为图像，借助冻结视觉模型检测异常并由视觉语言模型排序根因变量。</description>
-    <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.10987</guid>
-  </item>
-  <item>
-    <title>TanField：用于免训练3D异常检测的局部几何参考场</title>
-    <link>https://arxiv.org/abs/2612.10699</link>
-    <description>提出一种无需训练、无需神经网络的3D异常检测器，直接基于正常参考扫描，通过局部几何偏差度量实现点级与对象级异常检测。</description>
-    <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.10699</guid>
   </item>
 </channel>
 </rss>
