@@ -4,7 +4,42 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Mon, 21 Dec 2026 15:26:08 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:08:37 +0800</lastBuildDate>
+  <item>
+    <title>多尺度表面平衡响应用于统一3D异常检测</title>
+    <link>https://arxiv.org/abs/2612.34086</link>
+    <description>提出以名义表面为分析域、用四个多尺度平衡响应通道分解查询与表面偏差的统一3D异常检测框架，仅用正常扫描训练即可跨类别共享模型。</description>
+    <pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.34086</guid>
+  </item>
+  <item>
+    <title>从变化到异常：从正常表面学习3D异常形状</title>
+    <link>https://arxiv.org/abs/2612.34061</link>
+    <description>提出NOVA框架，利用对齐正常实例间的局部表面差异作为变形模式并强化生成伪异常，实现3D点云异常合成与检测。</description>
+    <pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.34061</guid>
+  </item>
+  <item>
+    <title>AR-PFlowAD：基于并行流的锚点引导残差建模用于3D异常检测</title>
+    <link>https://arxiv.org/abs/2612.33952</link>
+    <description>提出锚点引导的残差建模框架，用并行条件流建模局部残差与上下文对比分布，在Real3D-AD和Anomaly-ShapeNet上取得SOTA的3D点云异常检测性能。</description>
+    <pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.33952</guid>
+  </item>
+  <item>
+    <title>面向视频异常检测的语言持续学习</title>
+    <link>https://arxiv.org/abs/2612.33103</link>
+    <description>提出LCVAD框架，通过外部语言知识的演化实现视频异常检测的持续适应，无需参数更新或历史视频回放。</description>
+    <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.33103</guid>
+  </item>
+  <item>
+    <title>EvoVAD：面向视频异常检测的以数据为中心的递归自我改进</title>
+    <link>https://arxiv.org/abs/2612.33025</link>
+    <description>提出首个模型无关、以数据为中心的递归自我改进框架EvoVAD，通过无训练不确定性估计筛选高不确定视频，由进化智能体诊断并合成针对性数据微调检测器，实现部署期持续自适应。</description>
+    <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.33025</guid>
+  </item>
   <item>
     <title>CNS-Adapter：探索工业异常检测中的跨视角正常支持</title>
     <link>https://arxiv.org/abs/2612.30461</link>
@@ -109,41 +144,6 @@
     <description>提出一致多级表示校准方法，从像素、图像和语义三个层面提升跨域零样本异常检测中多级表示的稳定性，使源域阈值可直接迁移到未见目标域。</description>
     <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.16016</guid>
-  </item>
-  <item>
-    <title>预算化内存更新与选择性高分辨率细化的小样本工业异常检测</title>
-    <link>https://arxiv.org/abs/2612.16943</link>
-    <description>提出一种分辨率路由的小样本工业异常检测变体，通过448像素打分、224像素筛选更新内存库、仅对报警图像用896像素细化，在VisA六类上提升图像与像素AUROC。</description>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.16943</guid>
-  </item>
-  <item>
-    <title>PIGS：结合预训练几何与可提示分割的稀疏视角城市资产挖掘</title>
-    <link>https://arxiv.org/abs/2612.14645</link>
-    <description>提出零样本语义挖掘流程PIGS，融合预训练视觉几何Transformer、可提示实例分割器和2D高斯泼溅基底，从少量航拍图挖掘结构化城市资产。</description>
-    <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.14645</guid>
-  </item>
-  <item>
-    <title>CompActAD：组合激活最近邻匹配的无语言少样本视觉异常检测</title>
-    <link>https://arxiv.org/abs/2612.14091</link>
-    <description>提出CompActAD，将patch最近邻扩展为视觉词袋并加组合激活门控，无需语言或训练即在少样本异常检测上超越基于MLLM的AnomalyAgent。</description>
-    <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.14091</guid>
-  </item>
-  <item>
-    <title>DiffNeuron：解码视觉基础模型中的潜在差异知识</title>
-    <link>https://arxiv.org/abs/2612.14741</link>
-    <description>提出DiffNeuron，通过比较神经元在目标与背景上的激活差异来筛选差异选择性神经元，无需训练即可同时用于异常检测和变化检测。</description>
-    <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.14741</guid>
-  </item>
-  <item>
-    <title>别丢弃，复用：你的ViT暗藏零样本视觉异常检测能力</title>
-    <link>https://arxiv.org/abs/2612.12513</link>
-    <description>提出GLP-AD框架，仅用冻结的预训练ViT视觉编码器、不依赖文本先验，在视觉特征空间实现高效鲁棒的零样本异常检测。</description>
-    <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.12513</guid>
   </item>
 </channel>
 </rss>
