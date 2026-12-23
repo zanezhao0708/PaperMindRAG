@@ -4,7 +4,28 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Tue, 22 Dec 2026 15:08:37 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:42:31 +0800</lastBuildDate>
+  <item>
+    <title>RAD-V2：任意样本多模态2D/3D异常检测真的需要任务特定训练吗？</title>
+    <link>https://arxiv.org/abs/2612.31859</link>
+    <description>提出首个免训练框架RAD-V2，通过结构化记忆检索与多层最近邻块评分，统一实现跨类别任意样本的多模态2D/3D异常检测与定位。</description>
+    <pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.31859</guid>
+  </item>
+  <item>
+    <title>面向移动机器人工业应用的轻量级PatchCore异常检测</title>
+    <link>https://arxiv.org/abs/2612.32391</link>
+    <description>提出一种面向嵌入式单板机的轻量级PatchCore异常检测方法，通过coreset早停、多类统一和降维，在保持高检测性能的同时将内存占用降低98%以上。</description>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.32391</guid>
+  </item>
+  <item>
+    <title>Potato-Glow：利用Glow进行工业场景下基于视觉的异常检测——一种对比基准测试方法</title>
+    <link>https://arxiv.org/abs/2612.32793</link>
+    <description>该论文将基于Glow的可逆神经网络应用于工业马铃薯图像异常检测，并通过与传统方法的对比基准测试验证其性能优势。</description>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.32793</guid>
+  </item>
   <item>
     <title>多尺度表面平衡响应用于统一3D异常检测</title>
     <link>https://arxiv.org/abs/2612.34086</link>
@@ -123,27 +144,6 @@
     <description>提出ViPDA参数高效框架，显式提取并双路径路由异常视觉先验以缓解VLM工业异常检测中的视觉异常先验稀释问题。</description>
     <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.18297</guid>
-  </item>
-  <item>
-    <title>边缘化时序答案的无训练视频异常检测</title>
-    <link>https://arxiv.org/abs/2612.09485</link>
-    <description>提出FAM-VAD，将长片段整体输入视觉语言模型询问异常发生时段，通过对候选区间答案做逐帧边缘化得到异常分数，无需训练即可检测视频异常。</description>
-    <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.09485</guid>
-  </item>
-  <item>
-    <title>共同观察，独立推理：解耦键值构建的无训练视频异常检测</title>
-    <link>https://arxiv.org/abs/2612.09472</link>
-    <description>提出DeCoVAD，在冻结的视觉语言模型中用不同时间依赖分别构建注意力键和值，实现无需训练的视频异常检测。</description>
-    <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.09472</guid>
-  </item>
-  <item>
-    <title>CMRC：面向跨域零样本异常检测的一致多级表示校准</title>
-    <link>https://arxiv.org/abs/2612.16016</link>
-    <description>提出一致多级表示校准方法，从像素、图像和语义三个层面提升跨域零样本异常检测中多级表示的稳定性，使源域阈值可直接迁移到未见目标域。</description>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.16016</guid>
   </item>
 </channel>
 </rss>
