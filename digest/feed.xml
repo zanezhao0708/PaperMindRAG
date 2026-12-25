@@ -4,7 +4,28 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Thu, 24 Dec 2026 14:52:59 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:10:59 +0800</lastBuildDate>
+  <item>
+    <title>面向实时在线视频异常检测的情境化假设</title>
+    <link>https://arxiv.org/abs/2612.41140</link>
+    <description>提出免训练框架CHAD，通过为每个视频构建情境化假设库，将慢速假设生成与快速证据匹配异步分离，实现实时在线视频异常检测。</description>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.41140</guid>
+  </item>
+  <item>
+    <title>AnomalyPruning：面向工业异常检测大模型的自适应裁剪与注意力蒸馏Token剪枝</title>
+    <link>https://arxiv.org/abs/2612.40326</link>
+    <description>提出两阶段视觉Token剪枝框架AnomalyPruning，通过裁剪冗余感知预算分配与注意力蒸馏，在工业异常检测中大幅降低延迟且几乎不损失精度。</description>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.40326</guid>
+  </item>
+  <item>
+    <title>学习规范表示用于旋转不变与统一3D异常检测</title>
+    <link>https://arxiv.org/abs/2612.40301</link>
+    <description>提出CRU3D-AD框架，通过SO(3)等变规范化器在打分前将点云对齐到规范姿态，实现旋转不变且跨类别的统一3D异常检测。</description>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.40301</guid>
+  </item>
   <item>
     <title>ReCAP：基于自适应正常参考与残差校准的无训练视频异常检测</title>
     <link>https://arxiv.org/abs/2612.38336</link>
@@ -123,27 +144,6 @@
     <description>提出广义多模态工业异常检测任务与GemiAD框架，用单一架构支持RGB、点云、文本等多种输入组合，并在多基准上全面超越现有方法。</description>
     <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.19150</guid>
-  </item>
-  <item>
-    <title>Embodied-AD：通过机器人视角采集的工业异常检测</title>
-    <link>https://arxiv.org/abs/2612.24290</link>
-    <description>提出RoboIAD-40仿真基准与Embodied-AD统一框架，用3D高斯模板渲染位姿对齐的正常参考来条件化2D特征重建检测器，实现被动与主动机器人巡检。</description>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.24290</guid>
-  </item>
-  <item>
-    <title>AnoCalib：面向零样本工业异常检测的统一异常感知特征校准</title>
-    <link>https://arxiv.org/abs/2612.23687</link>
-    <description>提出一种即插即用、可在测试时学习的异常感知特征校准方法，通过可训练适配器、校准损失和无标签冷启动策略增强视觉基础模型的正常-异常判别能力，显著提升多种零样本工业异常检测框架性能。</description>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.23687</guid>
-  </item>
-  <item>
-    <title>释放正常样本：面向弱监督细粒度视频异常检测的语义解耦多实例学习</title>
-    <link>https://arxiv.org/abs/2612.19737</link>
-    <description>提出语义解耦多实例学习训练策略SD-MIL，将传统MIL优化分解为异常语义保持与正常语义增强两个目标，缓解视频级标签对正常片段的错误抑制。</description>
-    <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.19737</guid>
   </item>
 </channel>
 </rss>
