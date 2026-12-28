@@ -34,10 +34,12 @@ class Retriever:
     # ---------------- 对外主入口 ----------------
     def retrieve(self, query: str, top_k: int = None) -> List[dict]:
         """返回 [{text, source, seq, score}]，按相关度降序。"""
-        k = top_k or self.config.top_k
+        k = self.config.top_k if top_k is None else top_k
+        if k <= 0 or not len(self.store):
+            return []
         mode = self.config.retrieval_mode
         if mode == "bm25":
-            fused = self._bm25_ranking(query, k * 2)
+            fused = self._bm25_ranking(query, k)
         elif mode == "hybrid":
             dense = self._dense_ranking(query, k * 2)   # 阈值过滤在排名内完成
             sparse = self._bm25_ranking(query, k * 2)
@@ -53,8 +55,8 @@ class Retriever:
     def _dense_ranking(self, query: str, top_k: int) -> List[tuple]:
         """稠密向量排名；相似度低于阈值的文档不参与（防噪声）。"""
         q_vec = self.embedder.embed([query])[0]
-        hits = self.store.search(q_vec, top_k)
-        return [(self.store.index_of(c), s) for c, s in hits
+        hits = self.store.search_indices(q_vec, top_k)
+        return [(i, s) for i, s in hits
                 if s >= self.config.score_threshold]
 
     def _bm25_ranking(self, query: str, top_k: int) -> List[tuple]:

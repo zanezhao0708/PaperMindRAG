@@ -91,6 +91,7 @@ class RAGPipeline:
     # ================= 索引持久化 =================
     def _load_index(self):
         if self.store.load(self.index_dir):
+            self.retriever.rebuild_bm25()
             logger.info("已加载索引 %d 个块 (%s...)",
                         len(self.store), ", ".join(self.store.sources[:3]))
             return

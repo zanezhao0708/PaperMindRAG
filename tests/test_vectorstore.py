@@ -62,3 +62,21 @@ def test_remove_nonexistent_source_noop():
 
 def test_load_missing_index_returns_false(tmp_path):
     assert not VectorStore(dim=8).load(str(tmp_path / "nope"))
+
+
+def test_rejected_index_does_not_replace_live_matrix(tmp_path):
+    disk = VectorStore(dim=2)
+    disk.add(make_chunks(1), [[0, 1]])
+    disk.save(str(tmp_path))
+    live = VectorStore(dim=8)
+    live.add(make_chunks(1, "keep.pdf"), [vec(0)])
+    assert not live.load(str(tmp_path))
+    assert live.search(vec(0))[0][0]["source"] == "keep.pdf"
+
+
+def test_reject_mismatched_row_count(tmp_path):
+    disk = VectorStore(dim=8)
+    disk.add(make_chunks(1), [vec(0)])
+    disk.save(str(tmp_path))
+    np.save(tmp_path / "vectors.npy", np.zeros((2, 8)))
+    assert not VectorStore(dim=8).load(str(tmp_path))
