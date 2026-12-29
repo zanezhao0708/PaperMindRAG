@@ -4,7 +4,14 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Mon, 28 Dec 2026 16:23:11 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:52:50 +0800</lastBuildDate>
+  <item>
+    <title>0-CLIP：无需训练的异常检测，隐藏于CLIP投影层中</title>
+    <link>https://arxiv.org/abs/2612.43603</link>
+    <description>提出0-CLIP，一种无需训练的方法，将CLIP冻结视觉投影层转化为patch到文本的异常算子，实现零样本像素级与图像级异常检测。</description>
+    <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.43603</guid>
+  </item>
   <item>
     <title>面向实时在线视频异常检测的情境化假设</title>
     <link>https://arxiv.org/abs/2612.41140</link>
@@ -137,13 +144,6 @@
     <description>提出组合式逻辑异常检测基准CELAD及基于DETR的免训练匹配框架ROMAD，在全样本与少样本设置下均达SOTA。</description>
     <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.19309</guid>
-  </item>
-  <item>
-    <title>广义多模态工业异常检测</title>
-    <link>https://arxiv.org/abs/2612.19150</link>
-    <description>提出广义多模态工业异常检测任务与GemiAD框架，用单一架构支持RGB、点云、文本等多种输入组合，并在多基准上全面超越现有方法。</description>
-    <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.19150</guid>
   </item>
 </channel>
 </rss>
