@@ -4,7 +4,21 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Tue, 29 Dec 2026 15:52:50 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:31:44 +0800</lastBuildDate>
+  <item>
+    <title>消除歧义：基于跨模态特征替换器的少样本多模态异常检测</title>
+    <link>https://arxiv.org/abs/2612.46135</link>
+    <description>提出跨模态特征替换器CFR，通过推理时选择性替换不可靠重建特征，解决多模态异常检测中的一对多跨模态映射歧义问题。</description>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.46135</guid>
+  </item>
+  <item>
+    <title>基于深度学习的热带气旋转向检测</title>
+    <link>https://arxiv.org/abs/2612.46806</link>
+    <description>提出一种基于卫星红外图像对的时间异常检测框架，用共享ResNet50提取特征并结合EWC正则学习正常参考表示，以最近邻欧氏距离作为异常分数定位热带气旋转向事件。</description>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.46806</guid>
+  </item>
   <item>
     <title>0-CLIP：无需训练的异常检测，隐藏于CLIP投影层中</title>
     <link>https://arxiv.org/abs/2612.43603</link>
@@ -130,20 +144,6 @@
     <description>提出SceneVAU-Bench基准，为单场景VAD数据集补充自然语言异常描述，从识别、时序检测、空间定位、目标跟踪和上下文理解等多维度评测12种现有方法，揭示当前方法在场景特定异常理解上的显著不足。</description>
     <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.20127</guid>
-  </item>
-  <item>
-    <title>FlexVAD：基于异常专家混合的灵活视频异常检测</title>
-    <link>https://arxiv.org/abs/2612.19716</link>
-    <description>提出弱监督框架FlexVAD，通过异常专家混合、语义引导路由和双注意力多模态融合，同时兼顾闭集与开集场景的视频异常检测。</description>
-    <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.19716</guid>
-  </item>
-  <item>
-    <title>CELAD：面向逻辑异常检测的组合式评估</title>
-    <link>https://arxiv.org/abs/2612.19309</link>
-    <description>提出组合式逻辑异常检测基准CELAD及基于DETR的免训练匹配框架ROMAD，在全样本与少样本设置下均达SOTA。</description>
-    <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.19309</guid>
   </item>
 </channel>
 </rss>
