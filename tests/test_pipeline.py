@@ -93,3 +93,15 @@ def test_query_empty_store(offline_config):
     pipe = make_pipeline(offline_config)
     result = pipe.query("anything")
     assert "未在知识库" in result["answer"] or result["sources"] == []
+
+
+@pytest.mark.parametrize("mode", ["bm25", "hybrid"])
+def test_reload_restores_keyword_search(offline_config, tmp_path, mode):
+    offline_config.retrieval_mode = mode
+    offline_config.score_threshold = 0.99
+    _write(tmp_path / "docs", "patchcore.txt", ANOMALY_TEXT)
+    before = make_pipeline(offline_config).retriever.retrieve("PatchCore", top_k=1)
+    after = make_pipeline(offline_config).retriever.retrieve("PatchCore", top_k=1)
+    assert after == before
+    assert len(after) == 1
+    assert after[0]["source"] == "patchcore.txt"

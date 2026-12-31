@@ -98,3 +98,17 @@ def test_rrf_prefers_doc_found_by_both():
     r = Retriever(cfg, OneSideEmbedder(), store)
     hits = r.retrieve("anomaly detection")
     assert hits[0]["seq"] == 0  # 双路命中的排第一
+
+
+def test_bm25_limits_matches_and_keeps_ties_in_document_order():
+    store = _store_with(["same term"] * 6)
+    r = Retriever(Config(retrieval_mode="bm25"), ZeroEmbedder(), store)
+    assert [hit["seq"] for hit in r.retrieve("term", top_k=2)] == [0, 1]
+    assert r.retrieve("term", top_k=0) == []
+
+
+def test_rebuild_discards_old_postings():
+    idx = BM25Index().build(["old", "common old"])
+    idx.build(["new"])
+    assert idx.search("old") == []
+    assert idx.search("new new")[0][1] == 2 * idx.search("new")[0][1]

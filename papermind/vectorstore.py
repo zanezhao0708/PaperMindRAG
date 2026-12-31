@@ -70,13 +70,19 @@ class VectorStore:
     # ---------------- 检索 ----------------
     def search(self, query_vec: List[float],
                top_k: int = 5) -> List[Tuple[dict, float]]:
-        if len(self._chunks) == 0:
+        return [(self._chunks[i], score)
+                for i, score in self.search_indices(query_vec, top_k)]
+
+    def search_indices(self, query_vec: List[float],
+                       top_k: int = 5) -> List[Tuple[int, float]]:
+        """直接返回行号供混合检索使用，避免逐条反查元数据。"""
+        if not self._chunks or top_k <= 0:
             return []
         q = self._normalize(np.asarray([query_vec], dtype=np.float32))[0]
         scores = self._matrix @ q                    # 余弦相似度
         k = min(top_k, len(scores))
-        idx = np.argsort(-scores)[:k]
-        return [(self._chunks[i], float(scores[i])) for i in idx]
+        idx = np.argsort(-scores, kind="stable")[:k]
+        return [(int(i), float(scores[i])) for i in idx]
 
     # ---------------- 持久化 ----------------
     def save(self, index_dir: str):
@@ -92,14 +98,16 @@ class VectorStore:
         meta_p = os.path.join(index_dir, "chunks.json")
         if not (os.path.exists(vec_p) and os.path.exists(meta_p)):
             return False
-        self._matrix = np.load(vec_p)
         with open(meta_p, encoding="utf-8") as f:
             meta = json.load(f)
         if meta.get("version") != self.VERSION or meta.get("dim") != self.dim:
             print("[索引] 维度/版本不匹配，忽略旧索引")
             return False
-        self._chunks = meta["chunks"]
-        self.dim = meta["dim"]
+        chunks = meta.get("chunks")
+        matrix = np.load(vec_p, allow_pickle=False)
+        if not isinstance(chunks, list) or matrix.shape != (len(chunks), self.dim):
+            return False
+        self._matrix, self._chunks = matrix, chunks
         return True
 
     @staticmethod

@@ -8,10 +8,11 @@ BM25 恰好补上；两者用 RRF 融合（见 retriever.py）。
 中文支持：不引分词库，CJK 连续段切字符 bigram（"异常检测"->异常/常检/检测），
 词面召回足够且完全可解释。
 """
+import heapq
 import math
 import re
 from collections import Counter
-from typing import List, Tuple
+from typing import Dict, List, Tuple
 
 _WORD = re.compile(r"[a-zA-Z0-9]+")
 _CJK_RUN = re.compile(r"[\u4e00-\u9fff]+")
@@ -33,42 +34,35 @@ class BM25Index:
 
     def __init__(self, k1: float = 1.5, b: float = 0.75):
         self.k1, self.b = k1, b
-        self._doc_tf: List[Counter] = []
+        self._postings: Dict[str, List[Tuple[int, int]]] = {}
         self._doc_len: List[int] = []
-        self._df: Counter = {}          # 词 -> 出现过的文档数
-        self._n_docs = 0
         self._avgdl = 0.0
 
     def build(self, texts: List[str]) -> "BM25Index":
-        self._doc_tf, self._doc_len, self._df = [], [], Counter()
-        for t in texts:
-            toks = tokenize(t)
-            self._doc_tf.append(Counter(toks))
-            self._doc_len.append(len(toks))
-        self._n_docs = len(texts)
-        self._avgdl = (sum(self._doc_len) / self._n_docs) if self._n_docs else 0.0
-        for tf in self._doc_tf:
-            self._df.update(tf.keys())   # 每文档每词计一次 df
+        postings = {}
+        lengths = []
+        for i, text in enumerate(texts):
+            tokens = tokenize(text)
+            lengths.append(len(tokens))
+            for term, tf in Counter(tokens).items():
+                postings.setdefault(term, []).append((i, tf))
+        self._postings = postings
+        self._doc_len = lengths
+        self._avgdl = sum(lengths) / len(lengths) if lengths else 0.0
         return self
 
     def search(self, query: str, top_k: int = 10) -> List[Tuple[int, float]]:
-        """返回 (块索引, 分数) 降序；无词面重叠的文档不返回（分数为0）。"""
-        if self._n_docs == 0:
+        """只访问命中词的倒排列表，同分时按原文档顺序返回。"""
+        if top_k <= 0 or not self._postings:
             return []
-        q_tokens = tokenize(query)
-        scores: List[float] = [0.0] * self._n_docs
-        for tok in q_tokens:
-            df = self._df.get(tok)
-            if not df:                    # 语料中未出现 -> 无信息量
+        scores = {}
+        for term in tokenize(query):
+            matches = self._postings.get(term)
+            if not matches:
                 continue
-            idf = math.log(1 + (self._n_docs - df + 0.5) / (df + 0.5))
-            for i, tf_counter in enumerate(self._doc_tf):
-                tf = tf_counter.get(tok)
-                if not tf:
-                    continue
-                denom = tf + self.k1 * (1 - self.b + self.b *
-                                        self._doc_len[i] / (self._avgdl or 1))
-                scores[i] += idf * tf * (self.k1 + 1) / denom
-        ranked = sorted(((i, s) for i, s in enumerate(scores) if s > 0),
-                        key=lambda x: -x[1])
-        return ranked[:top_k]
+            df = len(matches)
+            idf = math.log(1 + (len(self._doc_len) - df + 0.5) / (df + 0.5))
+            for i, tf in matches:
+                denom = tf + self.k1 * (1 - self.b + self.b * self._doc_len[i] / self._avgdl)
+                scores[i] = scores.get(i, 0.0) + idf * tf * (self.k1 + 1) / denom
+        return heapq.nsmallest(top_k, scores.items(), key=lambda hit: (-hit[1], hit[0]))

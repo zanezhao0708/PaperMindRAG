@@ -11,7 +11,7 @@
 
 **每天北京时间 09:00**，GitHub Actions 自动完成：抓取 arXiv 最新 CV 异常检测论文 → DeepSeek 中文解读（标题翻译/一句话总结/方法亮点/★推荐评级/主题标签/今日概览）→ 自动生成日报提交到仓库。无需任何人工操作，Star 后每天来仓库看 [digest/](./digest/README.md) 就能跟踪领域最新进展。
 
-**这一步同时也是 RAG 知识库的自动供给**——新论文持续入库，问答系统随之"越用越懂"。
+想在本地问答中检索日报，可将所需的 `digest/YYYY-MM-DD.md` 上传到论文工作台。日报生成和本地知识库导入是两个独立步骤。
 
 ### 三种订阅方式
 
@@ -79,7 +79,7 @@ papermind serve --port 5000      # 启动 Web 服务
 
 ```bash
 make dev        # 安装开发依赖
-make test       # 42 个用例，全离线 2s 跑完（不下载模型/不联网）
+make test       # 离线运行 pytest（不下载模型/不联网）
 make lint       # ruff 代码检查
 ```
 
@@ -91,7 +91,7 @@ make docker-build && make docker-run   # gunicorn 生产级 WSGI
 
 ## 工程化实践
 
-- **测试**：`tests/` 54 个用例覆盖分块/向量库/嵌入降级/BM25/混合检索/端到端/HTTP 契约，**全离线可跑**（stub 掉外部依赖，本机与 CI 行为一致），CI 4 分钟内完成
+- **测试**：`tests/` 覆盖分块/向量库/嵌入降级/BM25/混合检索/端到端/HTTP 契约，**全离线可跑**（stub 掉外部依赖，本机与 CI 行为一致）
 - **CI**：[ci.yml](.github/workflows/ci.yml) push/PR 自动 lint + pytest（Python 3.10-3.12 矩阵），[daily.yml](.github/workflows/daily.yml) 每日日报
 - **增量摄入**：按 source 替换旧块（`VectorStore.remove_source`），重复上传不膨胀
 - **应用工厂**：`create_app()` + 懒加载 Pipeline + `/api/health` 存活探针 + 统一 JSON 错误处理（400/404/413/500）
@@ -224,6 +224,8 @@ papermind/
 ```
 
 ## 混合检索（BM25 + 稠密向量 RRF 融合）
+
+加载本地向量库时，系统会从已有文本块重建 BM25 倒排索引，无需重新上传论文。查询时只给包含检索词的文本块计算 BM25 分数。
 
 稠密向量擅长语义泛化（中文问句→英文论文），但专业术语词面匹配是弱项；BM25 相反。两路排名用 RRF 融合（`rrf(d)=Σ 1/(k+rank_i(d))`，按排名融合规避量纲不可比）。中文分词用 CJK 字符 bigram，零分词库依赖。
 
