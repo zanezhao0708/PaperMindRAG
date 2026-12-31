@@ -14,6 +14,7 @@ import re
 import sys
 import time
 import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 
 import requests
 
@@ -52,12 +53,30 @@ API_KEY = load_api_key()
 
 
 # ================= 一、抓取 arXiv =================
+def _retry_delay(error, attempt):
+    response = error.response
+    if response is None or response.status_code != 429:
+        return 15 * (attempt + 1)
+
+    value = response.headers.get("Retry-After", "").strip()
+    fallback = 60 * 2**attempt
+    try:
+        if value.isascii() and value.isdecimal():
+            delay = int(value)
+        else:
+            delay = parsedate_to_datetime(value).timestamp() - time.time()
+    except (ValueError, TypeError, OverflowError, OSError):
+        return fallback
+    if delay > 1800:
+        raise SystemExit("arXiv 要求等待超过 30 分钟，请稍后重跑日报。") from error
+    return delay if delay > 0 else fallback
+
+
 def fetch_papers() -> list:
     """调用 arXiv API，返回最近 DAYS_BACK 天内的论文列表。
 
-    arXiv 对高频请求返回 429 限流，这里做线性退避重试。
+    arXiv 对高频请求返回 429 限流，优先遵循 Retry-After，否则指数退避。
     """
-    last_err = None
     for attempt in range(5):
         try:
             resp = requests.get(ARXIV_API, params={
@@ -69,13 +88,12 @@ def fetch_papers() -> list:
             resp.raise_for_status()
             break
         except requests.RequestException as e:
-            last_err = e
-            wait = 15 * (attempt + 1)  # 15s/30s/45s/60s/75s
-            print(f"arXiv 抓取失败（{e}），{wait}s 后重试 "
+            if attempt == 4:
+                raise SystemExit(f"arXiv 抓取 5 次均失败：{e}") from e
+            wait = _retry_delay(e, attempt)
+            print(f"arXiv 抓取失败（{e}），{wait:g}s 后重试 "
                   f"({attempt + 1}/5)", file=sys.stderr)
             time.sleep(wait)
-    else:
-        raise SystemExit(f"arXiv 抓取 5 次均失败：{last_err}")
 
     ns = {"a": "http://www.w3.org/2005/Atom"}
     root = ET.fromstring(resp.text)
