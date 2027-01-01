@@ -4,7 +4,14 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Thu, 31 Dec 2026 15:31:44 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:45:00 +0800</lastBuildDate>
+  <item>
+    <title>面向可解释与生成式AI的胎儿超声图像分析</title>
+    <link>https://arxiv.org/abs/2612.50884</link>
+    <description>该论文以人为中心的可解释AI视角，利用扩散模型开发反事实生成方法，用于胎儿脑异常无监督检测、图像质量评估及早产预测，提升模型透明度与公平性。</description>
+    <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.50884</guid>
+  </item>
   <item>
     <title>消除歧义：基于跨模态特征替换器的少样本多模态异常检测</title>
     <link>https://arxiv.org/abs/2612.46135</link>
@@ -137,13 +144,6 @@
     <description>提出CORE-VAD框架，利用预训练多模态大模型作为判别编码器捕捉同一事件的上下文差异，解决弱监督视频异常检测中的训练时与测试时标签偏移问题。</description>
     <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.26062</guid>
-  </item>
-  <item>
-    <title>SceneVAU-Bench：场景特定视频异常理解基准</title>
-    <link>https://arxiv.org/abs/2612.20127</link>
-    <description>提出SceneVAU-Bench基准，为单场景VAD数据集补充自然语言异常描述，从识别、时序检测、空间定位、目标跟踪和上下文理解等多维度评测12种现有方法，揭示当前方法在场景特定异常理解上的显著不足。</description>
-    <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.20127</guid>
   </item>
 </channel>
 </rss>
