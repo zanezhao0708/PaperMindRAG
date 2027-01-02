@@ -4,7 +4,28 @@
     <title>PaperMind · CV 异常检测论文日报</title>
     <link>https://github.com/zanezhao0708/PaperMindRAG/blob/main/digest/README.md</link>
     <description>每日 arXiv CV 异常检测论文中文解读</description>
-    <lastBuildDate>Fri, 01 Jan 2027 15:45:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:20:16 +0800</lastBuildDate>
+  <item>
+    <title>多模态大模型哪些层对异常检测有效？跨图像与视频的逐层分析</title>
+    <link>https://arxiv.org/abs/2612.44741</link>
+    <description>系统评估六个多模态大模型从视觉编码器到LLM各层特征在图像与视频异常检测中的表现，揭示视觉编码器中间层适合外观异常、LLM层适合视频异常。</description>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.44741</guid>
+  </item>
+  <item>
+    <title>稀疏自编码器揭示扩散恢复过程中时间稳定的医学语义</title>
+    <link>https://arxiv.org/abs/2612.42127</link>
+    <description>提出P-DoD-SAE训练配方，通过重建尺度归一化的局部偏差方向残差，使扩散模型激活的稀疏方向在去噪时间步间保持稳定，并在肝脏MRI等基准上验证。</description>
+    <pubDate>Fri, 25 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.42127</guid>
+  </item>
+  <item>
+    <title>共识则信，分歧则扩散：基于多视角共识均衡的少样本工业异常检测</title>
+    <link>https://arxiv.org/abs/2612.41677</link>
+    <description>提出免训练的多视角共识均衡框架MVCE，通过多视角证据提取与一致性引导的共识均衡，统一多视角融合与自适应平滑，实现少样本工业异常检测的SOTA性能。</description>
+    <pubDate>Fri, 25 Dec 2026 08:00:00 +0800</pubDate>
+    <guid>https://arxiv.org/abs/2612.41677</guid>
+  </item>
   <item>
     <title>面向可解释与生成式AI的胎儿超声图像分析</title>
     <link>https://arxiv.org/abs/2612.50884</link>
@@ -123,27 +144,6 @@
     <description>提出首个模型无关、以数据为中心的递归自我改进框架EvoVAD，通过无训练不确定性估计筛选高不确定视频，由进化智能体诊断并合成针对性数据微调检测器，实现部署期持续自适应。</description>
     <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
     <guid>https://arxiv.org/abs/2612.33025</guid>
-  </item>
-  <item>
-    <title>CNS-Adapter：探索工业异常检测中的跨视角正常支持</title>
-    <link>https://arxiv.org/abs/2612.30461</link>
-    <description>提出跨视角正常支持（CNS）建模与即插即用的CNS-Adapter，在少样本条件下增强重建骨干网络，实现跨视角工业异常检测。</description>
-    <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.30461</guid>
-  </item>
-  <item>
-    <title>VideoFoundry：面向可扩展视频采集与标注的自进化智能体数据引擎</title>
-    <link>https://arxiv.org/abs/2612.26190</link>
-    <description>提出自进化智能体数据引擎VideoFoundry，联合自动化视频采集与标注，依据目标VideoLLM的验证反馈迭代优化搜索查询和标注策略，以极少人工干预构建领域相关训练数据。</description>
-    <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.26190</guid>
-  </item>
-  <item>
-    <title>CORE-VAD：标签偏移下的上下文感知视频异常检测</title>
-    <link>https://arxiv.org/abs/2612.26062</link>
-    <description>提出CORE-VAD框架，利用预训练多模态大模型作为判别编码器捕捉同一事件的上下文差异，解决弱监督视频异常检测中的训练时与测试时标签偏移问题。</description>
-    <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
-    <guid>https://arxiv.org/abs/2612.26062</guid>
   </item>
 </channel>
 </rss>
